@@ -28,6 +28,13 @@ The [V3 Damian handoff](research/specs/v3/DAMIAN_HANDOFF.md) is a historical **d
 For deeper project navigation use the [research index](research/README.md) and [model structure notes](Structure.md). Agent/mapping workflows live under `.agents/` and are not prerequisite reading for reviewing a scientific notebook.
 
 
+## Interactive Concept Map Viewer
+
+To inspect the author's personal research hierarchy, claim citations, reader notes, and separate AI reference graphs:
+1. Double-click [`Open_BEP_Mind_Map.bat`](./Open_BEP_Mind_Map.bat) (or run `python -m mindmap.preview --host 127.0.0.1 --port 8765 --owner-map "research/manual_map_sessions_2026_10_22/owner_working_map/current_map.yaml" --reference-map "research/manual_map_sessions_2026_10_22/owner_working_map/reference_map.yaml" --no-browser`).
+2. Open your browser to `http://127.0.0.1:8765/?mode=owner`.
+3. Click **Guided Tour** in the top navigation header for a 2-minute structured walkthrough across the main scientific branches. The tour card can be minimized/docked to the bottom via the `_` button or dragged across the screen.
+
 ## Optional branches and personal knowledge map
 
 The [branch guide](research/SUPERVISOR_BRANCH_GUIDE.md) explains what is in this curated \`main\` workspace and links to the **separate personal knowledge tree and read-only local viewer**, optional AI reference maps, source-specific benchmark branches and historical archives. These branches are available for inspection, **not** merged wholesale or claimed as validated scientific progress. Start with the notebooks and limitations above; explore a separate branch only if a specific question requires it.

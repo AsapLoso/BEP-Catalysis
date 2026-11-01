@@ -11,7 +11,7 @@ This folder separates the notebook you are actively developing from archived imp
 - [reference/](./reference/README.md) indexes the preserved implementations and proposals.
 - [reference/v3/](./reference/v3/) contains the V3 vertical slice and its pinned environment. It is a separate implementation for study, not the personal working notebook.
 - [reference/v4/](./reference/v4/README.md) contains the V4 dynamic CO model snapshot and its isolated engine copy. It is a reference implementation, not the personal working notebook.
-- [reference/legacy/](./reference/legacy/) contains older reactor-model artifacts.
+- [reference/legacy/](./reference/legacy/) contains older reactor-model artifacts, notably the author's original first-principles Method-of-Lines (MoL) model ([`c2h2_hydrogenation_transient_model.ipynb`](./reference/legacy/c2h2_hydrogenation_transient_model.ipynb)). This is the implementation most individually tailored by the author prior to encountering literature kinetic benchmarks: it formulates the full multi-scale state space of 1 480 coupled ODEs ($N_z = 20, N_r = 10, N_{gas} = 4, N_{surf} = 3$) coupling axial convection, spherical pore diffusion, and Langmuir–Hinshelwood chemistry, preserved as an authentic structural skeleton with spatial visualizers.
 - [reference/ai/](./reference/ai/) and [reference/snapshots/](./reference/snapshots/) hold AI proposals and saved drafts, with provenance described in the reference index.
 
 ## Benchmarks

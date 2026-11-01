@@ -20,7 +20,7 @@ Confirm with the user that Zotero has successfully auto-exported the latest coll
 Run the Python script located in the project management directory to diff the keys between the old backup and the new export.
 
 ```powershell
-python "c:\Users\Deuts\OneDrive - Delft University of Technology\Misc\Gemini\Aa Project management\Academics\BEP\Catalysis\0_Project_Management\check_zotero_sync.py"
+python scripts/check_zotero_sync.py
 ```
 
 ### 3. Review Changes with User

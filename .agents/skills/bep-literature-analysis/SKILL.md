@@ -16,7 +16,7 @@ Run this skill whenever new papers are added via `/zotero-sync`, or when the `li
 ### 1. Check Current Status
 Run the automated tracker script to generate the latest status matrix of all papers.
 ```powershell
-python "c:\Users\Deuts\OneDrive - Delft University of Technology\Misc\Gemini\Aa Project management\Academics\BEP\Catalysis\0_Project_Management\update_literature_tracker.py"
+python scripts/update_literature_tracker.py
 ```
 Review `Academics/BEP/Catalysis/literature_analysis_tracker.md` to identify which citekeys need analysis.
 

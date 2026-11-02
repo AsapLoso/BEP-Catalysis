@@ -1,3 +1,8 @@
+> [!WARNING]
+> **WORKING CANDIDATE — NOT OFFICIAL THESIS DOCUMENTATION**
+> **Status:** Unmerged Working Draft / Candidate for Review Only.
+> **Supervisory Notice:** This document is an unapproved working draft. It does not reflect an accepted TU Delft thesis submission, verified experimental claims, or merged main branch consensus. Do not cite, merge, or treat as official.
+
 # BEP scientific knowledge map — data contracts and edit workflow
 
 This existing Python/YAML mind-map application renders an evolving **scientific reference map** for the BEP on dynamic acetylene semi-hydrogenation in a packed-bed reactor. **Its data are the deliverable; the graph viewer is a consumer.** The existing SVG viewer also supports an explicitly selected, read-only snapshot of the owner's personal map, while preserving the AI reference map as a separate view.
@@ -13,9 +18,9 @@ This existing Python/YAML mind-map application renders an evolving **scientific 
 
 ## Start the local viewer
 
-From the repository root, open [Open_BEP_Mind_Map.bat](../Open_BEP_Mind_Map.bat). It starts the existing Python preview server, waits for the personal snapshot mode to become available, then opens the browser at the read-only owner view. The launcher reads the current checkout's research/manual_map_sessions_2026_10_22/owner_working_map/current_map.yaml and reference_map.yaml; it does not fetch another Git branch, update the source files, or treat AI citations as human-verified.
+From the repository root, open [Open_BEP_Mind_Map.bat](../Open_BEP_Mind_Map.bat). It starts the existing Python preview server, waits for the personal snapshot mode to become available, then opens the browser at the read-only owner view. The launcher reads the current checkout's `research/manual_map_sessions_2026_10_22/owner_working_map/current_map.yaml` and `reference_map.yaml`; it does not fetch another Git branch, update the source files, or treat AI citations as human-verified.
 
-The launcher creates an ignored .venv on first use and installs only the runtime packages in the root requirements.txt. To use a prepared Python interpreter, set BEP_MINDMAP_PYTHON to its executable path. BEP_MINDMAP_PORT selects a port; otherwise a free local port is chosen. BEP_MINDMAP_NO_BROWSER=1 is intended for automated smoke tests.
+The launcher creates an ignored `.venv` on first use and installs only the runtime packages in the root `requirements.txt`. To use a prepared Python interpreter, set `BEP_MINDMAP_PYTHON` to its executable path. `BEP_MINDMAP_PORT` selects a port; otherwise a free local port is chosen. `BEP_MINDMAP_NO_BROWSER=1` is intended for automated smoke tests.
 
 For a manual command from the repository root, run:
 
@@ -75,3 +80,7 @@ Root branches are derived from the loaded map; only known administrative root ki
 **Compatibility boundary:** the legacy `/api/promote` route is retained only as a clear HTTP 410 refusal. Use the AI reference editor only for AI-reference content; it cannot write owner progress, placement approvals, reading status, or positive citation verification. The opt-in owner snapshot view remains read-only.
 
 **Not a second viewer:** this README documents the current scientific dataset and its controlled Git history; no parallel frontend app is required.
+
+## Environment
+
+Python 3.12 with SciPy, installed from the root `requirements.txt` by the launcher. The viewer is a local static/YAML consumer and does not use Julia, SciML, or MATLAB.

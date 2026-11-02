@@ -1,3 +1,8 @@
+> [!WARNING]
+> **WORKING CANDIDATE — NOT OFFICIAL THESIS DOCUMENTATION**
+> **Status:** Unmerged Working Draft / Candidate for Review Only.
+> **Supervisory Notice:** This document is an unapproved working draft. It does not reflect an accepted TU Delft thesis submission, verified experimental claims, or merged main branch consensus. Do not cite, merge, or treat as official.
+
 # Evidence index
 
 This folder keeps source-faithful transcriptions, research analyses, and derived outputs separate. An imported branch artifact is not an owner-approved model assumption or proof of experimental validation.
@@ -19,3 +24,13 @@ The source branches remain available: [Schbib](https://github.com/AsapLoso/BEP-C
 - [reports/](../reports/README.md): consolidated findings and unresolved gates.
 
 Notebook outputs and previous branch execution receipts are historical snapshots. No notebook was rerun as part of importing these references into the central branch.
+
+## What an evidence class cannot support
+
+A transcription records what a source prints. A derived table records what a calculation returned. Neither is a simulation, and neither is a validated reproduction. The distinction matters most where a number looks finished: the Schbib derived result is a completed calculation whose conclusion is that reproduction is **blocked**, and the Larsen derived tables are a selected-row comparison, not a fit.
+
+Nothing here replaces the [legacy Method-of-Lines skeleton](../../notebooks/reference/legacy/README.md) as the author's own structure, and nothing here substitutes for a benchmark that has actually been reproduced.
+
+## Environment
+
+Scripts under `analysis/` and `derived/` target Python 3.12 with Pixi and SciPy. No file here was produced with Julia, SciML, or MATLAB.
